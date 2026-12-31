@@ -1,6 +1,15 @@
 # 3D and AI video samples
 
-A product film, an ad, an environment, a story, an assembly guide and a short visual. Click a picture to open the video with sound.
+An AI product film, a 3D product film, an ad, an environment, a story, an assembly guide and a short visual. Click a picture to open the video with sound.
+
+## TARN helmet
+**AI product film, 27 s.** One helmet stays still while the world around it changes from desert to neon rain, deep sea, ice and lava, each one mirrored in the visor.
+
+<a href="videos/tarn-helmet-169.mp4"><img src="previews/tarn-helmet-169.jpg" height="360" alt="TARN helmet"></a>
+
+Made with open AI models in ComfyUI on my own PC: Qwen Image for the keyframes and LTX for the motion. The same helmet stays consistent across 13 shots, and the main cuts land on the beat. The brand is invented.
+
+[Horizontal 16:9](videos/tarn-helmet-169.mp4)
 
 ## OBLO speaker
 **Product film, 20 s.** Beads dance on a speaker, one big beat throws them into the air, and the product opens layer by layer with every part named.
@@ -58,4 +67,4 @@ Every hit lands on the beat of the track, and the last frame runs straight into 
 
 ## Notes
 
-All six films are my own projects, not client work. Sunday War is a spec ad and has no connection with the brand. I use AI tools to help write the scripts. Sunday War and The Ice Orchard use AI-generated video, the other films do not.
+All seven films are my own projects, not client work. Sunday War is a spec ad and has no connection with the brand. I use AI tools to help write the scripts. TARN, Sunday War and The Ice Orchard use AI-generated video, the other films do not.

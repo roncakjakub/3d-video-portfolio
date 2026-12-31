@@ -1,6 +1,6 @@
 # 3D and AI video portfolio
 
-Seven mobile game ads with real physics, and six films: a product, an ad, an environment, a story, an assembly guide and a loop. Click a picture to open the video with sound.
+Seven mobile game ads with real physics, and seven films: two products, an ad, an environment, a story, an assembly guide and a loop. Click a picture to open the video with sound.
 
 ## [Mobile game ads](game-ads/)
 
@@ -19,14 +19,15 @@ Every ad comes in 9:16 and 16:9 from one simulation. The folder also has a compl
 ## [Product, story and other films](films/)
 
 <table>
-<tr><td align="center" width="33%"><a href="films/videos/oblo-speaker-916.mp4"><img src="films/previews/oblo-speaker-916.jpg" height="240" alt="OBLO speaker"></a><br><b>OBLO speaker</b><br><sub>Product film, 20 s</sub></td>
-<td align="center" width="33%"><a href="films/videos/luba-mini-ad-916.mp4"><img src="films/previews/luba-mini-ad-916.jpg" height="240" alt="Sunday War"></a><br><b>Sunday War</b><br><sub>Spec ad, 40 s</sub></td>
-<td align="center" width="33%"><a href="films/videos/castle-flythrough-916.mp4"><img src="films/previews/castle-flythrough-916.jpg" height="240" alt="Castle flythrough"></a><br><b>Castle flythrough</b><br><sub>Environment, 30 s</sub></td></tr>
-<tr><td align="center" width="33%"><a href="films/videos/ice-orchard-916.mp4"><img src="films/previews/ice-orchard-916.jpg" height="240" alt="The Ice Orchard"></a><br><b>The Ice Orchard</b><br><sub>Story explainer, 71 s</sub></td>
-<td align="center" width="33%"><a href="films/videos/barrel-sauna-169.mp4"><img src="films/previews/barrel-sauna-169.jpg" height="240" alt="Barrel sauna"></a><br><b>Barrel sauna</b><br><sub>Assembly animation, 30 s</sub></td>
-<td align="center" width="33%"><a href="films/videos/neon-reactor-916.mp4"><img src="films/previews/neon-reactor-916.jpg" height="240" alt="Neon Reactor"></a><br><b>Neon Reactor</b><br><sub>Seamless loop, 11 s</sub></td></tr>
+<tr><td align="center" width="33%"><a href="films/videos/tarn-helmet-169.mp4"><img src="films/previews/tarn-helmet-169.jpg" height="240" alt="TARN helmet"></a><br><b>TARN helmet</b><br><sub>AI product film, 27 s</sub></td>
+<td align="center" width="33%"><a href="films/videos/oblo-speaker-916.mp4"><img src="films/previews/oblo-speaker-916.jpg" height="240" alt="OBLO speaker"></a><br><b>OBLO speaker</b><br><sub>Product film, 20 s</sub></td>
+<td align="center" width="33%"><a href="films/videos/luba-mini-ad-916.mp4"><img src="films/previews/luba-mini-ad-916.jpg" height="240" alt="Sunday War"></a><br><b>Sunday War</b><br><sub>Spec ad, 40 s</sub></td></tr>
+<tr><td align="center" width="33%"><a href="films/videos/castle-flythrough-916.mp4"><img src="films/previews/castle-flythrough-916.jpg" height="240" alt="Castle flythrough"></a><br><b>Castle flythrough</b><br><sub>Environment, 30 s</sub></td>
+<td align="center" width="33%"><a href="films/videos/ice-orchard-916.mp4"><img src="films/previews/ice-orchard-916.jpg" height="240" alt="The Ice Orchard"></a><br><b>The Ice Orchard</b><br><sub>Story explainer, 71 s</sub></td>
+<td align="center" width="33%"><a href="films/videos/barrel-sauna-169.mp4"><img src="films/previews/barrel-sauna-169.jpg" height="240" alt="Barrel sauna"></a><br><b>Barrel sauna</b><br><sub>Assembly animation, 30 s</sub></td></tr>
+<tr><td align="center" width="33%"><a href="films/videos/neon-reactor-916.mp4"><img src="films/previews/neon-reactor-916.jpg" height="240" alt="Neon Reactor"></a><br><b>Neon Reactor</b><br><sub>Seamless loop, 11 s</sub></td></tr>
 </table>
 
 ## Notes
 
-All videos are my own projects, not client work. Sunday War is a spec ad and has no connection with the brand. I use AI tools to help write the scripts. Sunday War and The Ice Orchard use AI-generated video, the other films do not.
+All videos are my own projects, not client work. Sunday War is a spec ad and has no connection with the brand. I use AI tools to help write the scripts. TARN, Sunday War and The Ice Orchard use AI-generated video, the other films do not.
